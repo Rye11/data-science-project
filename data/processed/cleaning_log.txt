@@ -1,0 +1,9 @@
+CISC3015 project - data cleaning log (S3)
+======================================================================
+duplicate (title, release_date) pairs                   dropped     0 rows ( 4803 remain)
+status != 'Released'                                    dropped     8 rows ( 4795 remain)
+unparseable / missing release_date                      dropped     1 rows ( 4794 remain)
+implausible year / missing vote_average                 dropped     0 rows ( 4794 remain)
+======================================================================
+rows kept: 4794 / 4803  (99.8% retention)
+top-20 genre dummies created: ['Drama', 'Comedy', 'Thriller', 'Action', 'Romance', 'Adventure', 'Crime', 'Science Fiction', 'Horror', 'Family', 'Fantasy', 'Mystery', 'Animation', 'History', 'Music', 'War', 'Documentary', 'Western', 'Foreign', 'TV Movie']
